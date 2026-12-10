@@ -316,7 +316,7 @@ function renderNewsList(){
         <a class="news-link" href="${item.url}" target="_blank">
           <span class="news-date">${item.date}</span>
           <span class="news-tag">【${item.tag}】</span>
-          <span class="news-title">${item.title} ></span>
+          <span class="news-title">${item.title}</span>
         </a>
       </li>
       <!-- end news item -->`
@@ -343,7 +343,20 @@ $(document).ready(function () {
     $(".__tab_changing").removeClass("col-sm-6")
     $(".__tab_changing").addClass("col-sm-12")
   });
-  $("._show-slider").click();
+  $("._show-bg").click();
+
+  // 切換到「響應企業」後重新計算 owl carousel 尺寸（隱藏狀態下初始化寬度會是 0）
+  $('a[data-toggle="tab"][href="#our_member"]').on("shown.bs.tab", function () {
+    $("#our_member .owl-carousel").each(function () {
+      const owl = $(this).data("owlCarousel");
+      if (owl) owl.updateVars();
+    });
+  });
+
+  // 上方「響應企業」按鈕：捲動到區塊並切換到 our_member tab
+  $(".__go-our-member").click(function () {
+    $("._show-slider").click();
+  });
   // initProgressBar();
   createYearOptions();
   renderMemberList();

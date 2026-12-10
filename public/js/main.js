@@ -1037,7 +1037,7 @@ function animatecounters() {
         var $this = $(this);
         options = $.extend({
             formatter: function (value, options) {
-                return currency(value, { separator: ',', precision: 0 }).format();
+                return currency(value, { separator: ',', precision: options.decimals || 0 }).format();
             },
         }, options || {}, $this.data('countToOptions') || {});
         $this.countTo(options);
