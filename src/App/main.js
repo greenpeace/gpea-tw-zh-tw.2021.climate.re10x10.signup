@@ -288,7 +288,7 @@ function renderMemberList() {
 
 function renderNewsList(){
   let pagiOptions = {
-    pageSize: 10,
+    pageSize: 5,
     pageRange: 1,
     prevText: '',
     nextText: '',

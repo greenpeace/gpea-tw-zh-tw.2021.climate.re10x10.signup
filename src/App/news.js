@@ -1,5 +1,17 @@
 const newsList = [
   {
+    "date": "Dec 14,2026",
+    "tag": "報告",
+    "title": "2025 年企業綠電倡議年度報告",
+    "url": "https://issuu.com/greenpeace_eastasia/docs/re10x10_2025_"
+  },
+  {
+    "date": "Dec 14,2026",
+    "tag": "新聞稿",
+    "title": "中小企業有錢也買不到綠電！ 綠色和平籲用電大戶優先自發自用　政府落實綠電平權",
+    "url": "https://www.greenpeace.org/taiwan/?p=48032"
+  },
+  {
     "date": "Feb 21,2025",
     "tag": "新聞稿",
     "title": "綠色和平推動臺灣中小企業綠電佔比近24%  更勝半導體產業",
